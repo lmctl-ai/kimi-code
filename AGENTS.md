@@ -131,3 +131,7 @@ When a change replaces or bypasses an existing path, require a list of what the 
 ### Silent failure outranks a crash
 
 A change that makes the product silently ignore configuration, silently approve or skip an action, or silently drop data is the most severe finding: users get no signal to report.
+
+## Durable memory
+
+Start at `durable-memory/index.md` for the fork overview, build/test notes and current status.

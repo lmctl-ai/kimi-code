@@ -33,6 +33,37 @@ on:
         required: false
         type: string
         default: ''
+  workflow_dispatch:
+      upload-artifact-prefix:
+        description: 'Prefix for uploaded artifact name'
+        required: false
+        type: string
+        default: 'kimi-code-native'
+      retention-days:
+        description: 'Artifact retention in days'
+        required: false
+        type: number
+        default: 3
+      sign-macos:
+        description: 'Whether to sign + notarize macOS builds (requires Apple secrets)'
+        required: false
+        type: boolean
+        default: false
+      sign-windows:
+        description: 'Whether to sign Windows builds with Azure Artifact Signing (requires AZURE_* secrets and AZURE_TRUSTED_SIGNING_* variables)'
+        required: false
+        type: boolean
+        default: false
+      sha:
+        description: 'Commit to build; empty builds the triggering commit'
+        required: false
+        type: string
+        default: ''
+      version:
+        description: 'Release version (x.y.z) set into the CLI package and embedded into the compiled executable; empty keeps package.json'
+        required: false
+        type: string
+        default: ''
     secrets:
       APPLE_CERTIFICATE_P12:
         required: false
