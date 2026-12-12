@@ -4,6 +4,13 @@ Reply in the same language as the user.
 
 This is a TypeScript monorepo built for agent-assisted development. Keep the root `AGENTS.md` limited to hot-path rules: the project map, hard constraints, and workflow requirements — things every task needs to know.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/kimi-code
+fork_of: MoonshotAI/kimi-code   # FORK-NOTES.md; kept for lmctl, patches acp-runtime-after-reap
+```
+
 ## Working Principles
 
 - Think from first principles. Start from real requirements, code facts, and verification results; if the goal is unclear, discuss it with the user first.
